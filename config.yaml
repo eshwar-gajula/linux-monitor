@@ -1,0 +1,9 @@
+monitor:
+  interval: 5
+  log_file: "system_health.log"
+  consecutive_breach_limit: 3
+
+thresholds:
+  cpu: 80
+  memory: 80
+  disk: 85
